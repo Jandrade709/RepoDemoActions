@@ -15,18 +15,18 @@ jobs:
     
     steps:
       - name: Checkout Repo
-      - uses: actions/checkout@v6
+        uses: actions/checkout@v6
 
       - name: Setup pyhton
-      - uses: actions/setup-python@v6
+        uses: actions/setup-python@v6
         with:
           python-version: '3.13'
 
       - name: Run script
-      - run: python ./stats.py
+        run: python ./stats.py
 
       - name: Auto commit
-      - uses: stefanzweifel/git-auto-commit-action@v7
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: Actualiza estadisticas
           commit_user_name: Jandrade709
